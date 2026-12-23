@@ -57,7 +57,8 @@ local ide = "nvim"
 --   hl.exec_cmd("waybar & hyprpaper & firefox")
 -- end)
 hl.on("hyprland.start", function()
-	hl.exec_cmd("swaybg -m fill	-i $HOME/.config/hypr/custom_wallpaper.png")
+	hl.exec_cmd("xsettingsd")
+	hl.exec_cmd("swaybg -m fill	-i $HOME/.config/hypr/wallpapers/custom_wallpaper.png")
 	hl.exec_cmd("waybar");
 	hl.exec_cmd(terminal);
 end);
@@ -70,6 +71,7 @@ end);
 -- See https://wiki.hypr.land/configuring/core/environment-variables/
 
 hl.env("XCURSOR_SIZE", "24")
+hl.env("XCURSOR_THEME", "Bibata-Modern-Ice")
 hl.env("HYPRCURSOR_SIZE", "24")
 
 
@@ -292,7 +294,7 @@ hl.bind(mainMod .. " + R", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + B", hl.dsp.window.fullscreen())
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("hyprctl dispatch exec swaylock")) -- Lock the screen
-hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("wlogout --protocol layer-shell")) -- show the logout window
+hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("nwg-bar")) -- show the logout window
 
 -- Move focus with mainMod + LDUR keys
 hl.bind(mainMod .. " + H", hl.dsp.focus({ direction = "left" }))

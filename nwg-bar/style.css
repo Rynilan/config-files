@@ -1,0 +1,36 @@
+
+window {
+    background-color: rgba(0, 0, 0, 0.70);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+}
+
+button {
+    background-color: rgba(35, 39, 54, 0.95);
+    color: #e5e9f0;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+
+    padding: 18px 24px;
+    margin: 10px;
+
+    transition: 200ms;
+}
+
+button:hover {
+    background-color: #454b68;
+    border-color: #89b4fa;
+}
+
+button:active {
+    background-color: #89b4fa;
+    color: #11111b;
+}
+
+label {
+    color: #e5e9f0;
+    font-size: 14px;
+    font-weight: bold;
+}
+

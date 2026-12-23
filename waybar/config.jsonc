@@ -78,7 +78,7 @@
     "custom/exit": {
         "format": "⏻",
         "tooltip-format": "Powermenu",
-        "on-click": "wlogout",
+        "on-click": "nwg-bar",
         "tooltip": false
     },
 
@@ -181,6 +181,6 @@
             "activated": "",
             "deactivated": ""
         },
-        "on-click-right": "swaylock"        
+        "on-click-right": "hyprlock"        
     }
 }
