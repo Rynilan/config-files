@@ -6,12 +6,12 @@
   },
   {
     "label": "_Suspender",
-    "exec": "systemctl suspend; hyprlock;",
+    "exec": "sh /home/Ilan/.config/nwg-bar/suspender.sh",
     "icon": "/usr/share/nwg-bar/images/system-suspend.svg"
   },
   {
     "label": "_Sair",
-    "exec": "sddm",
+    "exec": "sh /home/Ilan/.config/nwg-bar/sair.sh",
     "icon": "/usr/share/nwg-bar/images/system-log-out.svg"
   },
   {

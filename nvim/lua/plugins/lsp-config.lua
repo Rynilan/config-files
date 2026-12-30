@@ -52,6 +52,9 @@ return {
 			vim.lsp.config("cypher_ls", {
 				capabilities = capabilities
 			})
+			vim.lsp.config("angularls", {
+				capbilities = capabilities
+			})
 		end,
 	},
 }

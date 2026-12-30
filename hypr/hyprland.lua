@@ -29,6 +29,14 @@ hl.monitor({
     scale    = "auto",
 })
 
+hl.monitor({
+    output = "HDMI-A-1",
+    mode = "preferred",
+    position = "0x0",
+    scale = 1,
+    mirror = "eDP-1",
+})
+
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -293,7 +301,7 @@ hl.bind(mainMod .. " + R", hl.dsp.layout("togglesplit"))    -- dwindle only
 
 hl.bind(mainMod .. " + B", hl.dsp.window.fullscreen())
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("hyprctl dispatch exec swaylock")) -- Lock the screen
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("hyprlock")) -- Lock the screen
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("nwg-bar")) -- show the logout window
 
 -- Move focus with mainMod + LDUR keys
